@@ -1,0 +1,369 @@
+
+/* Ամբողջ էջի ձևավորում */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f6f8;
+    color: #333;
+}
+
+/* Կայքի վերնամաս */
+header {
+    background-color: #174b65;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+header p {
+    font-size: 20px;
+}
+
+
+/* Գլխավոր մենյու */
+nav {
+    background-color: #12394e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 22px;
+}
+
+/* Մենյուի հղումներ */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Մկնիկը պահելիս */
+nav a:hover {
+    color: #f4bd61;
+    transform: translateY(-3px);
+}
+
+
+/* Բաժիններ */
+section {
+    background-color: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* Ներքևի հատված */
+footer {
+    background-color: #174b65;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Գլխավոր պատկերային հատված */
+.hero {
+    min-height: 500px;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("images/charentsavan.jpg.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+/* Գլխավոր վերնագիր */
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Նկարագրություն */
+.hero p {
+    font-size: 21px;
+    max-width: 600px;
+    line-height: 1.6;
+    text-shadow: 1px 1px 4px black;
+}
+
+/* Գլխավոր կոճակ */
+.hero-button {
+    display: inline-block;
+    background-color: #e6a23c;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+/* Կոճակի վրա մկնիկը պահելիս */
+.hero-button:hover {
+    background-color: #c77d16;
+    transform: scale(1.05);
+}
+
+/* Մեր քաղաքի մասին բաժին */
+.about {
+    padding: 50px 8%;
+    background-color: #ffffff;
+}
+
+.about h2 {
+    text-align: center;
+    color: #174b65;
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.about-text {
+    flex: 1;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.about-text h3 {
+    color: #174b65;
+    font-size: 25px;
+}
+
+.about-content img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Քաղաքի պատմություն */
+.history {
+    padding: 55px 8%;
+    background-color: #eaf2f5;
+    text-align: center;
+}
+
+.history h2 {
+    color: #174b65;
+    font-size: 34px;
+}
+
+.history-intro {
+    color: #555;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.history-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.history-card:hover {
+    transform: translateY(-7px);
+}
+
+.history-card span {
+    display: inline-block;
+    background-color: #174b65;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.history-card h3 {
+    color: #174b65;
+    font-size: 23px;
+}
+
+.history-card p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Տեսարժան վայրերի բաժին */
+.places {
+    padding: 55px 8%;
+    background-color: #f2f6f8;
+    text-align: center;
+}
+
+.places h2 {
+    color: #174b65;
+    font-size: 34px;
+}
+
+.places-intro {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+.places-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.place-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-8px);
+}
+
+.place-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+.place-card img {
+    transition: transform 0.4s ease;
+}
+
+.place-card a {
+    display: block;
+    overflow: hidden;
+}
+
+.place-card a:hover img {
+    transform: scale(1.1);
+}
+.place-info {
+    padding: 20px;
+}
+
+.place-info h3 {
+    color: #174b65;
+    font-size: 21px;
+}
+
+.place-info p {
+    color: #555;
+    line-height: 1.7;
+}
+/* Կայքի ստորին հատված */
+.footer {
+    background-color: #12394e;
+    color: white;
+    text-align: center;
+    padding: 45px 20px 20px;
+}
+
+.footer h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.footer-slogan {
+    color: #f4bd61;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f4bd61;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.25);
+    padding-top: 15px;
+    font-size: 14px;
+    color: #d5e1e7;
+}
+/* Կայքի հարմարեցում հեռախոսների համար */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 20px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-content img {
+        width: 100%;
+    }
+
+    .timeline {
+        grid-template-columns: 1fr;
+    }
+
+    .places-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
